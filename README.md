@@ -6,6 +6,8 @@
 
 [Windows用インストーラー Kotoori.Setup.1.0.7.zip](https://github.com/kermount-dev/Kotoori-TextEditor/releases/download/v1.0.7/Kotoori.Setup.1.0.7.zip "Kotoori.Setup.1.0.7.zip")
 
+ダウンロード前に特徴や基本操作を日本語でまとめて確認したい場合は、[ことおり Kotoori テキストエディタの特徴・使い方案内ページ](https://socialistic.ai/ja/skill/kotoori-texteditor-e97b84?utm_source=github&utm_medium=readme&utm_campaign=20261206-non-english-novel-writing&utm_content=hyperlink)もあわせてご覧いただけます（Windows アプリの紹介と公式リポジトリへの案内ページです）。
+
 VS Codeと同じテキストエディタエンジン(Monaco Editor)を使いつつ、 **コードスニペットや拡張機能に対応しない** ことで軽量かつ迷わない操作性を実現しています。
 拡張機能をダウンロードする必要がないので、インストールしてすぐに使い始められます。
 
